@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Una experiencia refrescante inspirada en Coca-Cola.">
+  <title>Coca-Cola — Comparte la magia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement">
+    UNA PAUSA, UN MOMENTO, UNA COCA-COLA <span>♥️</span>
+  </div>
+
+  <header class="header" id="inicio">
+    <a class="brand" href="#inicio">
+      <span class="brand-mark">Coca-Cola</span>
+      <small>REAL MAGIC</small>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav" id="mainNav">
+      <a href="#experiencia">Experiencia</a>
+      <a href="#sabores">Sabores</a>
+      <a href="#historia">Nuestra esencia</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <button class="header-cta" data-scroll="#sabores">
+      Descubre más <span>↗️</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="dot"></span> ABRE LA FELICIDAD
+        </p>
+
+        <h1>Hay momentos<br>que saben a <em>magia.</em></h1>
+
+        <p class="hero-text">
+          Pequeños instantes, grandes recuerdos.
+          Comparte una Coca-Cola y convierte lo cotidiano
+          en algo extraordinario.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn btn-red" data-scroll="#experiencia">
+            Explorar experiencia <span>→</span>
+          </button>
+
+          <button class="play-btn" id="storyButton">
+            <span class="play-icon">▶️</span>
+            Ver nuestra historia
+          </button>
+        </div>
+
+        <div class="hero-note">
+          <span class="note-line"></span>
+          SIENTE EL MOMENTO · DESDE 1886
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="sun-disc"></div>
+        <div class="hero-photo"></div>
+
+        <div class="floating-label">
+          Sabor<br><b>único.</b>
+        </div>
+
+        <div class="vertical-word">TASTE THE FEELING</div>
+
+        <div class="hero-sticker">
+          ABRE<br><b>UNA</b><br>SONRISA
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>01 / 03</span>
+        <span class="scroll-cue">DESLIZA PARA DESCUBRIR ↓</span>
+        <span>COCA-COLA ©</span>
+      </div>
+    </section>
+
+    <section class="intro section-pad" id="experiencia">
+      <div class="section-kicker">01 — MOMENTOS QUE UNEN</div>
+
+      <div class="intro-grid">
+        <h2>
+          Lo mejor de la vida<br>
+          pasa <em>cuando compartimos.</em>
+        </h2>
+
+        <div>
+          <p>
+            Una mesa llena de amigos, una conversación
+            que no termina, una tarde inesperada.
+            No hacen falta grandes planes para crear
+            recuerdos inolvidables.
+          </p>
+
+          <button class="text-link" data-scroll="#historia">
+            Conoce nuestra esencia <span>↗️</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="feature-photo">
+        <div class="feature-overlay">
+          <span>EL INGREDIENTE SECRETO</span>
+          <h3>Estar juntos<br>lo cambia todo.</h3>
+          <button class="round-button" id="momentButton" aria-label="Leer mensaje">
+            ↗️
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="flavors section-pad" id="sabores">
+      <div class="section-kicker">02 — ENCUENTRA TU FAVORITA</div>
+
+      <div class="section-heading">
+        <h2>
+          Un mundo de<br>
+          <em>refrescantes</em> posibilidades.
+        </h2>
+        <p>
+          Cada momento tiene su sabor.<br>
+          ¿Cuál va contigo hoy?
+        </p>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="product-card product-classic">
+          <div class="product-image can classic-can">
+            <span>Coca-Cola</span>
+            <small>ORIGINAL TASTE</small>
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h3>Original</h3>
+              <p>El sabor que une generaciones.</p>
+            </div>
+            <button class="circle-arrow product-detail" data-product="Original" aria-label="Ver Coca-Cola Original">
+              ↗️
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card product-zero">
+          <div class="product-image can zero-can">
+            <span>Coca-Cola</span>
+            <small>ZERO AZÚCAR</small>
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h3>Zero Azúcar</h3>
+              <p>Todo el sabor, sin azúcar.</p>
+            </div>
+            <button class="circle-arrow product-detail" data-product="Zero Azúcar" aria-label="Ver Coca-Cola Zero">
+              ↗️
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card product-light">
+          <div class="product-image can light-can">
+            <span>Coca-Cola</span>
+            <small>LIGHT</small>
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h3>Light</h3>
+              <p>Ligera y llena de personalidad.</p>
+            </div>
+            <button class="circle-arrow product-detail" data-product="Light" aria-label="Ver Coca-Cola Light">
+              ↗️
+            </button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="center-action">
+        <button class="btn btn-outline" id="allProducts">
+          Conocer los sabores <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="quote-section" id="historia">
+      <div class="quote-image"></div>
+
+      <div class="quote-content">
+        <div class="section-kicker light-kicker">
+          03 — NUESTRA ESENCIA
+        </div>
+
+        <p class="quote-mark">“</p>
+
+        <h2>
+          La magia está<br>
+          en las cosas<br>
+          <em>simples.</em>
+        </h2>
+
+        <p>
+          Desde hace generaciones, nos inspira una idea
+          sencilla: compartir un momento puede hacer
+          el día mucho mejor.
+        </p>
+
+        <button class="btn btn-white" id="valuesButton">
+          Descubre nuestros valores <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="newsletter section-pad" id="contacto">
+      <div>
+        <div class="section-kicker">04 — SIGAMOS EN CONTACTO</div>
+
+        <h2>
+          Una buena noticia<br>
+          siempre <em>refresca.</em>
+        </h2>
+
+        <p>
+          Déjanos tu correo para recibir novedades
+          y momentos especiales.
+        </p>
+      </div>
+
+      <form id="newsletterForm" class="newsletter-form">
+        <label for="email">TU CORREO ELECTRÓNICO</label>
+
+        <div class="email-row">
+          <input
+            type="email"
+            id="email"
+            placeholder="nombre@correo.com"
+            required
+          >
+
+          <button type="submit" aria-label="Suscribirme">
+            →
+          </button>
+        </div>
+
+        <small id="formMessage">
+          Al suscribirte aceptas recibir comunicaciones de novedades.
+        </small>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#inicio">
+      <span class="brand-mark">Coca-Cola</span>
+      <small>REAL MAGIC</small>
+    </a>
+
+    <div class="footer-links">
+      <a href="#experiencia">Experiencia</a>
+      <a href="#sabores">Sabores</a>
+      <a href="#historia">Nuestra esencia</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+
+    <div class="socials">
+      <a href="https://www.facebook.com/CocaCola" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+      <a href="https://www.instagram.com/cocacola/" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
+      <a href="https://www.youtube.com/user/CocaCola" target="_blank" rel="noopener" aria-label="YouTube">▶️</a>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 THE COCA-COLA COMPANY</span>
+      <span>DISEÑO CON PROPÓSITO · EXPERIENCIA DEMOSTRATIVA</span>
+      <a href="#inicio">VOLVER ARRIBA ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="infoModal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">
+        ×
+      </button>
+
+      <p class="section-kicker">COCA-COLA · REAL MAGIC</p>
+
+      <h2 id="modalTitle">Comparte la magia.</h2>
+
+      <p id="modalText">
+        Los mejores momentos son los que compartimos.
+      </p>
+
+      <button class="btn btn-red" id="modalOk">
+        ¡Entendido! <span>→</span>
+      </button>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
